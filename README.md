@@ -62,6 +62,8 @@ Modality priors in multimodal large language models (MLLMs) include visual prior
 
 ### Evaluation
 
+(19 Mar 2026) [To See or To Please: Uncovering Visual Sycophancy and Split Beliefs in VLMs](https://arxiv.org/abs/2603.18373) [[Code]](https://github.com/hongrui16/ToSeeorToPlease)
+
 (18 Apr 2025) [The Mirage of Performance Gains: Why Contrastive Decoding Fails to Address Multimodal Hallucination](https://arxiv.org/abs/2504.10020v2)
 
 (4 Mar 2025) [Words or Vision: Do Vision-Language Models Have Blind Faith in Text?](https://arxiv.org/abs/2503.02199)
